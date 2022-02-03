@@ -1,8 +1,6 @@
-Capstone Rogue-lite Project: Dimension Gate
-
-## **Game Concept**
-Introduction
- Dimension Gate is a Fantasy/SF combined 2D Top View Rogue-lite shooter.
+# **Game Concept**
+## Introduction
+Dimension Gate is a Fantasy/SF combined 2D Top View Rogue-lite shooter.
 
 
 ## **Genre**
@@ -19,7 +17,7 @@ Existing example: Vampire Survivors
 * 10 minutes of survival limitation per stage
 * The (almost) infinite amount of enemies
 
-## **Rules**
+# **Rules**
 ### Player
 The only actions the player can do are move and aim. Attacks happen automatically. The player can use multiple weapons at the same time. There are 3 different ways that player can enhance their power: 
 1. Level up by killing monsters or pick up the Exp gem.
