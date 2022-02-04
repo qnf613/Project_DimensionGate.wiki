@@ -31,6 +31,9 @@ Basically, monsters are chasing the player, and damaging the player when they co
 Each stage has its own theme and the type of monster that appears also depends on the theme. In each stage, the player must summon and hunt the boss monster within 10 minutes. The faster the player hunts the boss monster, more Chests will be dropped. Once the player kills the boss monster, the player can move to the next stage.
 
 ## **Existing References**
-Gameplay ![capsule_616x353](https://user-images.githubusercontent.com/57201883/152437067-4b90a2e6-8e8c-420f-aa19-90dfee36ce67.jpg)
+### Gameplay 
+![capsule_616x353](https://user-images.githubusercontent.com/57201883/152437067-4b90a2e6-8e8c-420f-aa19-90dfee36ce67.jpg) ![capsule_616x353](https://user-images.githubusercontent.com/57201883/152454759-ebffc9db-ad84-4ab7-8ddb-97ef7e86e73f.jpg)
 
-Stage and Boss system ![Risk_of_Rain_2](https://user-images.githubusercontent.com/57201883/152437784-0c0e7a3a-7f68-4dcd-ab86-95e91008bacf.jpg)
+
+### Stage and Boss system 
+![Risk_of_Rain_2](https://user-images.githubusercontent.com/57201883/152437784-0c0e7a3a-7f68-4dcd-ab86-95e91008bacf.jpg)
