@@ -27,6 +27,7 @@ The white arrow being shot from the player is a magic arrow which shoots towards
 
 This is the Big F-ing Sword, it has a low attack speed and range but does massive damage towards the player's cursor.
 
+***
 
 These are all weapons the player can obtain from chests.
 
