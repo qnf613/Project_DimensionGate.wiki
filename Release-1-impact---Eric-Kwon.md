@@ -8,7 +8,7 @@ In the first release of this project, I was focused on building the systems of t
 
 
 ***
-### 1. Stage Clear Condition
+## 1. Stage Clear Condition
 ![clear condition](https://user-images.githubusercontent.com/57201883/156711068-e7e578a9-7cb6-497c-a184-0340f14e7c21.gif)
 
 This is an image that demonstrates how players can clear the stage.
